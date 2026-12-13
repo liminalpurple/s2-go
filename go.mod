@@ -3,7 +3,7 @@ module github.com/liminalpurple/s2-go
 go 1.27.3
 
 require (
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 )
 
