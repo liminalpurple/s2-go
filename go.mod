@@ -1,6 +1,6 @@
 module github.com/liminalpurple/s2-go
 
-go 1.27.3
+go 1.26.7
 
 require (
 	github.com/onsi/ginkgo/v2 v2.39.1

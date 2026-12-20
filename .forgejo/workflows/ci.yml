@@ -30,3 +30,15 @@ jobs:
 
       - name: Test
         run: go test -v ./...
+
+      # go.mod's version is a promise to anyone importing this module, so check
+      # it too. Same job, so the C++ library is only built once.
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
+      - name: Vet and test with the minimum Go
+        run: |
+          go version
+          go vet ./...
+          go test -v ./...
